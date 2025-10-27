@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <title>Imagen Información</title>
+    <link rel="stylesheet" href="estilo.css">
+  </head>
+
+  <body>
+    <main id="tarjeta">
+      <div class="receta-item">
+        <img src="uno.jpeg" alt="pastel" id="img-pastel" onclick="mostrarReceta('info-pastel')">
+
+        <div id="info-pastel" class="info-receta">
+          <div class="receta-contenido">
+          <div class="contenido-dividido">
+          <div class="receta-texto">
+            <h1>Tarta de Limón y Merengue </h1>
+            <h2>> Ingredientes</h2>
+            <lu>
+                <li>Para la base:</li>
+                <li> de galletas digestive (o galletas María)
+                100g de mantequilla derretida</li>
+                <li>Para el relleno de limón:</li>
+                400g de leche condensada
+                4 yemas de huevo
+                120ml de jugo de limón fresco
+                1cucharadita de ralladura de limón</li>
+                <li>Para el merengue:</li>
+                    4 claras de huevo
+                200g de azúcar
+                1 cucharadita de esencia de vainilla
+                1 pizca de sal</li>
+                
+            </lu>
+
+
+          <h3>Procedimiento</h3>
+          <p> Base: Tritura las galletas y mezcla con la mantequilla derretida. Hornea 10 min a 180°C. Deja enfriar.
+            Relleno: Mezcla la leche condensada, las yemas y el jugo de limón. Cocina a fuego medio hasta que espese. Vierte sobre la base de galleta.
+            Merengue: Bate las claras con el azúcar hasta que estén firmes. Cubre la tarta con el merengue. Hornea 10-12 min a 180°C hasta dorarse.
+          </p>
+          </div>
+          <div class="receta-imagen">
+          <img src="uno.jpeg">
+        </div>
+
+        <button class="boton-cerrar" onclick="cerrarReceta('info-pastel')">Cerrar Receta</button>
+        </div>
+      </div>
+    </main>
+    <script src="ejecucion.js"></script>
+  </body>
+</html>
